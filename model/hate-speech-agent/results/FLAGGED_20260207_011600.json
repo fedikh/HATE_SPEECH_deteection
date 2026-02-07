@@ -1,0 +1,35 @@
+{
+  "audio_file": "FLAGGED_20260207_011600.wav",
+  "audio_full_path": "C:\\Users\\ASUS\\Downloads\\hackathon-main\\hackathon-main\\model\\hate-speech-agent\\test_audio\\monitoring\\FLAGGED_20260207_011600.wav",
+  "transcription": {
+    "text": "I hate like people, like people in fact, black, you are black",
+    "language": "en",
+    "language_probability": 0.323
+  },
+  "hate_speech_detection": {
+    "is_hate_speech": true,
+    "confidence": 0.9997,
+    "severity": "severe",
+    "categories": [
+      "racism"
+    ],
+    "all_predictions": [
+      {
+        "label": "hate",
+        "score": 0.9997
+      },
+      {
+        "label": "nothate",
+        "score": 0.0003
+      }
+    ]
+  },
+  "guidance": "🚨 SEVERE HATE SPEECH DETECTED\n\nConfidence: 100.0%\nSeverity: SEVERE\nCategories: racism\n\nThis content contains severe hate speech that could cause serious harm. Immediate action is recommended.\n\nRecommended Actions:\n1. Report this content to platform moderators immediately\n2. Document the incident with screenshots and timestamps\n3. Consider contacting appropriate authorities if threats are present\n4. Seek support if you're affected by this content\n5. Do not engage directly with the source\n",
+  "metadata": {
+    "processed_at": "2026-02-07T01:16:00.934977",
+    "segment_number": 2,
+    "noise_reduction_applied": true,
+    "saved_at": "2026-02-07T01:16:33.430075",
+    "saved_to": "C:\\Users\\ASUS\\Downloads\\hackathon-main\\hackathon-main\\model\\hate-speech-agent\\results\\FLAGGED_20260207_011600.json"
+  }
+}

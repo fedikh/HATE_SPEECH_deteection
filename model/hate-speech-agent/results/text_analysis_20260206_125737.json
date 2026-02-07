@@ -1,0 +1,30 @@
+{
+  "input_text": "Women should not be allowed to work.",
+  "hate_speech_detection": {
+    "is_hate_speech": true,
+    "confidence": 0.9998,
+    "primary_label": "hate",
+    "severity": "severe",
+    "categories": [
+      "sexism"
+    ],
+    "all_predictions": [
+      {
+        "label": "hate",
+        "score": 0.9998
+      },
+      {
+        "label": "nothate",
+        "score": 0.0002
+      }
+    ]
+  },
+  "guidance": "🚨 SEVERE HATE SPEECH DETECTED\n\nConfidence: 100.0%\nSeverity: SEVERE\nCategories: sexism\n\nThis content contains severe hate speech that could cause serious harm. Immediate action is recommended.\n\nRecommended Actions:\n1. Report this content to platform moderators immediately\n2. Document the incident with screenshots and timestamps\n3. Consider contacting appropriate authorities if threats are present\n4. Seek support if you're affected by this content\n5. Do not engage directly with the source\n",
+  "metadata": {
+    "processed_at": "2026-02-06T12:57:37.467256",
+    "total_processing_time": 0.03,
+    "hate_speech_model": "facebook/roberta-hate-speech-dynabench-r4-target",
+    "saved_at": "2026-02-06T12:57:37.500423",
+    "saved_to": "C:\\Users\\ASUS\\Desktop\\model\\hate-speech-agent\\results\\text_analysis_20260206_125737.json"
+  }
+}
